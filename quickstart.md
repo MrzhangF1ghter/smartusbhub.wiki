@@ -29,16 +29,15 @@
 
 - **USB下行端口** 4个：用于连接USB设备 
 
-<img src="https://github.com/MrzhangF1ghter/smartusbhub/blob/main/document/assets/parts.jpg" style="zoom:50%;" />
-
+<img src="./assets/parts.jpg" style="zoom:50%;" />
 
 **[1]按键 x4：**
 
-> 单击：打开/关闭对应通道
+> **单击：**打开/关闭对应通道
 >
-> 长按：[按键1] 3秒：切换工作模式：普通/互锁
+> **长按：**[按键1] 3秒：切换工作模式：普通/互锁
 >
-> ​     [按键2] 3秒：启用/关闭上电恢复功能
+> ​            [按键2] 3秒：启用/关闭上电恢复功能
 
 **[2]通道指示灯 x4：**
 
@@ -114,7 +113,7 @@
 
 ### **连接说明：**
 
-<img src="https://github.com/MrzhangF1ghter/smartusbhub/blob/main/document/assets/connection.jpg" style="zoom:67%;" />
+<img src="./assets/connection.png" alt="connection" style="zoom: 40%;" />
 
 ### **控制说明：**
 
