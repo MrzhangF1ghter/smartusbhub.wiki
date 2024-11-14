@@ -113,7 +113,7 @@
 
 ### **连接说明：**
 
-![connection]("https://github.com/MrzhangF1ghter/smartusbhub/blob/main/document/assets/connection.jpg")
+<img src="https://github.com/MrzhangF1ghter/smartusbhub/blob/main/document/assets/connection.jpg" style="zoom:67%;" />
 
 ### **控制说明：**
 
