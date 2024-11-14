@@ -29,7 +29,7 @@
 
 - **USB下行端口** 4个：用于连接USB设备 
 
-<img src="./assets/parts.jpg" style="zoom:50%;" />
+![连接说明](https://github.com/MrzhangF1ghter/smartusbhub/blob/main/document/assets/parts.jpg)
 
 **[1]按键 x4：**
 
@@ -113,7 +113,7 @@
 
 ### **连接说明：**
 
-<img src="./assets/connection.png" alt="connection" style="zoom: 40%;" />
+![连接说明](https://github.com/MrzhangF1ghter/smartusbhub/blob/main/document/assets/connection.png)
 
 ### **控制说明：**
 
